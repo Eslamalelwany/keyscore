@@ -245,7 +245,7 @@ function startPlay() {
             } else {
             let span = document.createElement("span");
             span.className = "good";
-            let textSpan = document.createTextNode("Good job shithead");
+            let textSpan = document.createTextNode("Good job");
             span.appendChild(textSpan);
             finishMessage.appendChild(span);
             // remove upcoming words
@@ -254,7 +254,7 @@ function startPlay() {
         } else {
             let span = document.createElement("span");
             span.className = "bad";
-            let textSpan = document.createTextNode("WRONG shithead");
+            let textSpan = document.createTextNode("WRONG");
             span.appendChild(textSpan);
             finishMessage.appendChild(span);
         }
@@ -262,4 +262,5 @@ function startPlay() {
 
     },1000)
 }
+
 
